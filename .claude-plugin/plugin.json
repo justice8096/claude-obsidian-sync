@@ -1,0 +1,13 @@
+{
+  "name": "obsidian-conversation-sync",
+  "version": "0.2.0",
+  "description": "Saves the useful parts of a Claude conversation as notes in an Obsidian vault, filed by topic. Shows a plan first and writes nothing until you approve.",
+  "author": {
+    "name": "Justice E. Chase",
+    "url": "https://github.com/justice8096"
+  },
+  "license": "CC0-1.0",
+  "homepage": "https://github.com/justice8096/claude-obsidian-sync",
+  "repository": "https://github.com/justice8096/claude-obsidian-sync",
+  "keywords": ["obsidian", "notes", "markdown", "export", "knowledge-base"]
+}

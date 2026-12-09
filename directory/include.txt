@@ -1,0 +1,8 @@
+# Files that go into the Anthropic directory edition.
+# One path per line. "source -> destination" renames on the way.
+.claude-plugin/plugin.json
+.claude-plugin/icon.png
+skills
+commands
+README.md
+LICENSE

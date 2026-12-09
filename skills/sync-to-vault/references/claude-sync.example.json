@@ -1,0 +1,21 @@
+{
+  "routing": {
+    "topics": {
+      "AI/ML": "AI-Research",
+      "Web Development": "Software/Web",
+      "Data Science": "Analytics",
+      "Writing": "Content",
+      "Research": "Research"
+    },
+    "customTopics": {
+      "Finance": { "keywords": ["budget", "portfolio"], "folder": "Finance" }
+    },
+    "defaultFolder": "Claude-Output"
+  },
+  "syncLog": "sync-log.json",
+  "options": {
+    "minWords": 100,
+    "injectWikilinks": true,
+    "createIndexes": true
+  }
+}
