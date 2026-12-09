@@ -1,8 +1,0 @@
-{
-  "name": "claude-obsidian-sync",
-  "version": "0.1.0",
-  "description": "Bidirectional sync between Claude sessions and Obsidian vault — routes AI-generated content to correct folders by topic analysis",
-  "author": "justice8096",
-  "skills": ["skills/sync-to-vault"],
-  "commands": ["commands/sync-now.md", "commands/configure-routing.md"]
-}
